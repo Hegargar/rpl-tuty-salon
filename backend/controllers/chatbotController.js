@@ -1,4 +1,4 @@
-const pool = require('../config/db');
+const chatbotModel = require('../models/chatbotModel');
 
 function formatRupiah(amount) {
   return 'Rp ' + Number(amount || 0).toLocaleString('id-ID');
@@ -14,18 +14,13 @@ async function askChatbot(req, res) {
     const q = rawQuestion.toLowerCase();
 
     // Ambil nomor WA dari profil untuk fallback
-    const profileRes = await pool.query('SELECT whatsapp_number, salon_name FROM tb_salon_profile LIMIT 1');
-    const waNumber = profileRes.rows[0]?.whatsapp_number || '6281288165666';
+    const profile = await chatbotModel.getSalonContact();
+    const waNumber = profile?.whatsapp_number || '6281288165666';
 
     // 1. Cek kecocokan langsung pada katalog layanan (tb_services) jika user menanyakan harga/layanan tertentu
-    const servicesRes = await pool.query(`
-      SELECT s.service_name, s.price, s.price_note, s.description, c.category_name
-      FROM tb_services s
-      JOIN tb_service_categories c ON s.id_category = c.id_category
-      WHERE s.is_available = TRUE
-    `);
+    const availableServices = await chatbotModel.getAvailableServicesForChatbot();
 
-    const matchedServices = servicesRes.rows.filter((srv) => {
+    const matchedServices = availableServices.filter((srv) => {
       const nameWords = srv.service_name.toLowerCase().split(/[\s/+(),-]+/).filter((w) => w.length >= 4);
       const catMatch = q.includes(srv.category_name.toLowerCase());
       const wordMatch = nameWords.some((w) => q.includes(w));
@@ -49,11 +44,11 @@ Semua layanan menggunakan sistem Walk-In (datang langsung). Ingin cek antrean du
     }
 
     // 2. Cek kecocokan kata kunci pada basis pengetahuan (tb_chatbot_kb)
-    const kbRes = await pool.query('SELECT intent_topic, keywords, response_answer FROM tb_chatbot_kb');
+    const knowledgeBase = await chatbotModel.getAllKnowledgeBase();
     let bestMatch = null;
     let bestScore = 0;
 
-    for (const row of kbRes.rows) {
+    for (const row of knowledgeBase) {
       const keywords = String(row.keywords || '')
         .toLowerCase()
         .split(',')
