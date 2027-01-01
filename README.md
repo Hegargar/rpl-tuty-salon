@@ -6,7 +6,7 @@ Mitra: **Tuty Salon (Tuty Hair & Beauty)** — Perum Griya Alam Sentosa Blok X 2
 ## Pembaruan Utama (v3.0 — Sinkron BRD v2, FSD v2 & Mockup Baru)
 - **3 Kategori Layanan Resmi:** `Hair Care`, `Makeup`, dan `Nail Art` (seluruh referensi *Body Spa/Lulur* telah dihapus).
 - **Palet Desain & Logo Baru:** Deep Plum (`#4A1530`), Berry Magenta (`#B80D57`), Soft Blush (`#F7E3EC`), Warm Cream (`#FDF8F9`) + logo baru **Tuty Hair & Beauty** (`public/logo-tuty.png`).
-- **Kebijakan Walk-In & Kartu Kupon 5 Cap:** Tanpa form booking online; dilengkapi tombol Redirect WhatsApp (`0812-8816-5666`), peta Google Maps Cileungsi, dan simulasi Kartu Kupon 5 Cap.
+- **Kebijakan Walk-In & Kartu Kupon 10 Stempel:** Tanpa form booking online; dilengkapi tombol Redirect WhatsApp (`0812-8816-5666`), peta Google Maps Cileungsi, dan simulasi Kartu Kupon 10 Stempel (minimal transaksi Rp 100.000 dapat 1 stempel; kumpulkan 10 stempel untuk gratis perawatan rambut; pencatatan asli tetap kartu fisik di kasir).
 - **Arsitektur Terpisah (3 Port):**
   - `backend/` → REST API Express + PostgreSQL (`tuty_salon_db`, 7 tabel) + JWT + bcrypt + Multer (**Port 5000**)
   - `frontend-public/` → Website Company Profile + Chatbot 24/7 (**Port 5173**)
