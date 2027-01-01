@@ -19,7 +19,7 @@ Mitra: **Tuty Salon (Tuty Hair & Beauty)** — Perum Griya Alam Sentosa Blok X 2
 ### 1. Setup Database PostgreSQL
 1. Buka **pgAdmin** atau terminal `psql`, lalu buat database baru bernama **`tuty_salon_db`**.
 2. Jalankan file `database/schema.sql` terlebih dahulu.
-3. Jalankan file `database/seed.sql` untuk mengisi 3 kategori layanan, katalog harga, promo kupon 5 cap, galeri testimoni, dan FAQ Chatbot.
+3. Jalankan file `database/seed.sql` untuk mengisi 3 kategori layanan, katalog harga, promo kupon 10 stempel, galeri testimoni, dan FAQ Chatbot.
 
 ### 2. Jalankan Backend API (Terminal 1 — Port 5000)
 ```bash
