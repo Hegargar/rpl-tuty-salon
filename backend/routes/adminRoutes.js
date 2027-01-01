@@ -17,7 +17,7 @@ router.delete('/services/:id', ctrl.deleteService);
 router.post('/galleries', upload.single('image'), ctrl.createGallery);
 router.delete('/galleries/:id', ctrl.deleteGallery);
 
-// Promo & Kartu Kupon 5 Cap
+// Promo & Kartu Kupon 10 Stempel
 router.post('/promos', ctrl.createPromo);
 router.put('/promos/:id', ctrl.updatePromo);
 router.delete('/promos/:id', ctrl.deletePromo);

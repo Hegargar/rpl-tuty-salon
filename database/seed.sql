@@ -65,13 +65,13 @@ INSERT INTO tb_services (id_category, updated_by, service_name, price, price_not
 (3, 1, 'Nail Art Custom (Cat Eye / Gliter / Motif)', 130000, 'Mulai dari', 'Desain nail art estetik sesuai referensi warna dan aksesoris pilihan.', TRUE, TRUE),
 (3, 1, 'Remove Gel Polish + Vitamin Kuku', 35000, 'Aman tanpa merusak kuku', 'Pelepasan gel polish secara lembut dilanjutkan pemberian nutrisi kuku.', TRUE, FALSE);
 
--- 5. Promo & Program Kartu Kupon Loyalitas 5 Cap
+-- 5. Promo & Program Kartu Kupon Loyalitas 10 Stempel
 INSERT INTO tb_promos_coupons (updated_by, title, description, coupon_rules, valid_until, is_active) VALUES
 (
     1,
-    'Kartu Kupon Loyalitas 5 Cap Kunjungan',
-    'Kumpulkan 5 cap pada Kartu Kupon fisik Tuty Salon setiap kali perawatan, dan dapatkan Diskon 50% untuk layanan pilihan atau GRATIS Creambath!',
-    '1. Kartu Kupon berbentuk kartu fisik yang diberikan dan dicap langsung di kasir Tuty Salon.\n2. Setiap 1 kali kunjungan perawatan minimal Rp 50.000 berhak mendapatkan 1 cap stempel resmi.\n3. Setelah terkumpul 5 cap, kartu dapat langsung ditukarkan dengan Diskon 50% perawatan atau Gratis 1x Creambath.\n4. Kartu berlaku untuk seluruh kategori layanan (Hair Care, Makeup, dan Nail Art) dan tidak dapat diuangkan.',
+    'Kartu Kupon Loyalitas 10 Stempel',
+    'Setiap transaksi minimal Rp 100.000 di Tuty Salon mendapat 1 stempel pada Kartu Kupon fisik. Kumpulkan 10 stempel untuk mendapatkan gratis perawatan rambut!',
+    E'1. Kartu Kupon berbentuk kartu fisik resmi yang diberikan dan distempel langsung di kasir Tuty Salon.\n2. Setiap transaksi minimal Rp 100.000 berhak mendapatkan 1 stempel resmi.\n3. Setelah terkumpul 10 stempel, kartu dapat langsung ditukarkan dengan gratis perawatan rambut di Tuty Salon.\n4. Kartu berlaku untuk transaksi layanan di Tuty Salon, tidak dapat diuangkan, dan pencatatan stempel asli tetap memakai kartu fisik di kasir.',
     '2026-12-31',
     TRUE
 ),
@@ -104,8 +104,8 @@ INSERT INTO tb_chatbot_kb (updated_by, intent_topic, keywords, response_answer) 
 (
     1,
     'kartu_kupon_promo',
-    'kupon,cap,stempel,stamp,promo,diskon,gratis,loyalitas,member,hadiah',
-    'Tuty Salon memiliki program Kartu Kupon Loyalitas fisik 5 Cap! Setiap kunjungan perawatan di salon mendapat 1 cap resmi di kasir. Kumpulkan 5 cap untuk ditukarkan dengan Diskon 50% perawatan pilihan atau GRATIS 1x Creambath. Kartu kupon tetap berbentuk kartu fisik di lokasi salon ya Kak.'
+    'kupon,cap,stempel,stamp,promo,gratis,loyalitas,member,hadiah',
+    'Tuty Salon memiliki program Kartu Kupon Loyalitas fisik 10 Stempel! Setiap transaksi minimal Rp 100.000 di salon berhak mendapatkan 1 stempel resmi di kasir. Kumpulkan 10 stempel untuk ditukarkan dengan GRATIS perawatan rambut. Pencatatan stempel asli tetap menggunakan kartu fisik di kasir Tuty Salon ya Kak.'
 ),
 (
     1,

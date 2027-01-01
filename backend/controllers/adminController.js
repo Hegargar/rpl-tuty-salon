@@ -124,7 +124,7 @@ async function deleteGallery(req, res) {
   }
 }
 
-// ==================== CRUD PROMO & KUPON 5 CAP (tb_promos_coupons) ====================
+// ==================== CRUD PROMO & KUPON 10 STEMPEL (tb_promos_coupons) ====================
 async function createPromo(req, res) {
   try {
     const { title, description, coupon_rules, valid_until, is_active = true } = req.body;
