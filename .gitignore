@@ -1,3 +1,5 @@
 node_modules/
 .env
 CONTEXT_RPL.md
+backend/logs/
+dist/

@@ -66,7 +66,7 @@ CREATE TABLE tb_services (
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
--- 5. Tabel Promo & Aturan Kartu Kupon Loyalitas 5 Cap
+-- 5. Tabel Promo & Aturan Kartu Kupon Loyalitas 10 Stempel
 CREATE TABLE tb_promos_coupons (
     id_promo SERIAL PRIMARY KEY,
     updated_by INT REFERENCES tb_users(id_user) ON DELETE SET NULL,

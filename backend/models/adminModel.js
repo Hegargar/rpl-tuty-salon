@@ -67,7 +67,7 @@ async function deleteGallery(id) {
   return result.rows[0] || null;
 }
 
-// ==================== PROMO & KUPON 5 CAP (tb_promos_coupons) ====================
+// ==================== PROMO & KUPON 10 STEMPEL (tb_promos_coupons) ====================
 async function getAllPromos() {
   const result = await pool.query('SELECT * FROM tb_promos_coupons ORDER BY id_promo ASC');
   return result.rows;
