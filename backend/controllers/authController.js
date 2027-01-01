@@ -1,6 +1,6 @@
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
-const pool = require('../config/db');
+const authModel = require('../models/authModel');
 const { JWT_SECRET } = require('../middleware/auth');
 
 async function login(req, res) {
@@ -10,12 +10,7 @@ async function login(req, res) {
       return res.status(400).json({ message: 'Email dan kata sandi wajib diisi.' });
     }
 
-    const result = await pool.query(
-      'SELECT id_user, name, email, password_hash, role, is_active FROM tb_users WHERE LOWER(email) = LOWER($1)',
-      [email.trim()]
-    );
-
-    const user = result.rows[0];
+    const user = await authModel.findUserByEmail(email.trim());
     if (!user) {
       return res.status(401).json({ message: 'Email atau kata sandi salah.' });
     }
