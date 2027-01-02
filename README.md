@@ -3,8 +3,8 @@
 **Kelompok 2 (Kelas 4IA06) — Universitas Gunadarma**
 Mitra: **Tuty Salon (Tuty Hair & Beauty)** — Perum Griya Alam Sentosa Blok X 25 No. 100, Cileungsi, Bogor.
 
-## Pembaruan Utama (v3.0 — Sinkron BRD v2, FSD v2 & Mockup Baru)
-- **3 Kategori Layanan Resmi:** `Hair Care`, `Makeup`, dan `Nail Art` (seluruh referensi *Body Spa/Lulur* telah dihapus).
+## Pembaruan Utama 
+- **3 Kategori Layanan:** `Hair Care`, `Makeup`, dan `Nail Art` (seluruh referensi *Body Spa/Lulur* telah dihapus).
 - **Palet Desain & Logo Baru:** Deep Plum (`#4A1530`), Berry Magenta (`#B80D57`), Soft Blush (`#F7E3EC`), Warm Cream (`#FDF8F9`) + logo baru **Tuty Hair & Beauty** (`public/logo-tuty.png`).
 - **Kebijakan Walk-In & Kartu Kupon 10 Stempel:** Tanpa form booking online; dilengkapi tombol Redirect WhatsApp (`0812-8816-5666`), peta Google Maps Cileungsi, dan simulasi Kartu Kupon 10 Stempel (minimal transaksi Rp 100.000 dapat 1 stempel; kumpulkan 10 stempel untuk gratis perawatan rambut; pencatatan asli tetap kartu fisik di kasir).
 - **Arsitektur Terpisah (3 Port):**
